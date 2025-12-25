@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\uploads\\IdCards\\36a07536-de4b-4c58-b531-5fc3c1898c22.jpg",
+      "PackagePath": "staticwebassets\\uploads\\IdCards\\36a07536-de4b-4c58-b531-5fc3c1898c22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\uploads\\IdCards\\f6066647-5293-41f7-ad53-f4b5f1ae8ec3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\IdCards\\f6066647-5293-41f7-ad53-f4b5f1ae8ec3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\uploads\\UserPhotos\\1ed665cb-1bb7-4b2f-8ab3-e65ea402fc80.jpg",
+      "PackagePath": "staticwebassets\\uploads\\UserPhotos\\1ed665cb-1bb7-4b2f-8ab3-e65ea402fc80.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AIN.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AIN.API.props",
+      "PackagePath": "build\\AIN.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AIN.API.props",
+      "PackagePath": "buildMultiTargeting\\AIN.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AIN.API.props",
+      "PackagePath": "buildTransitive\\AIN.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

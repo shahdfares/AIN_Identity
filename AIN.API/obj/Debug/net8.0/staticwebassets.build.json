@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "x6dWeFvcpXF2ynQcXkAYfAETuPX480Uo9CaPlJLrTR0=",
+  "Source": "AIN.API",
+  "BasePath": "_content/AIN.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "AIN.API\\wwwroot",
+      "Source": "AIN.API",
+      "ContentRoot": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\",
+      "BasePath": "_content/AIN.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\uploads\\IdCards\\36a07536-de4b-4c58-b531-5fc3c1898c22.jpg",
+      "SourceId": "AIN.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\",
+      "BasePath": "_content/AIN.API",
+      "RelativePath": "uploads/IdCards/36a07536-de4b-4c58-b531-5fc3c1898c22.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\IdCards\\36a07536-de4b-4c58-b531-5fc3c1898c22.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\uploads\\IdCards\\f6066647-5293-41f7-ad53-f4b5f1ae8ec3.jpg",
+      "SourceId": "AIN.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\",
+      "BasePath": "_content/AIN.API",
+      "RelativePath": "uploads/IdCards/f6066647-5293-41f7-ad53-f4b5f1ae8ec3.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\IdCards\\f6066647-5293-41f7-ad53-f4b5f1ae8ec3.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\uploads\\UserPhotos\\1ed665cb-1bb7-4b2f-8ab3-e65ea402fc80.jpg",
+      "SourceId": "AIN.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Pc.Shop\\Desktop\\AIN\\AIN\\AIN.API\\wwwroot\\",
+      "BasePath": "_content/AIN.API",
+      "RelativePath": "uploads/UserPhotos/1ed665cb-1bb7-4b2f-8ab3-e65ea402fc80.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\UserPhotos\\1ed665cb-1bb7-4b2f-8ab3-e65ea402fc80.jpg"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\bin\Debug\net8.0\AIN.Core.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\bin\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\bin\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\EFCoreSqlServerNetTopologySuite.cs
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\refint\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Core\obj\Debug\net8.0\ref\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\bin\Debug\net8.0\AIN.Core.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\bin\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\bin\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\EFCoreSqlServerNetTopologySuite.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\refint\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Core\obj\Debug\net8.0\ref\AIN.Core.dll

@@ -1,0 +1,24 @@
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Application.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Application.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Application.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\bin\Debug\net8.0\AIN.Infrastructure.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Appl.A573659B.Up2Date
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\refint\AIN.Application.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Application\obj\Debug\net8.0\ref\AIN.Application.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Application\obj\Debug\net8.0\AIN.Application.sourcelink.json

@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "Intrusion"
+  },
+
+  {
+    "Name": "Fight"
+  },
+
+  {
+    "Name": "Vandalism"
+  },
+
+  {
+    "Name": "Theft"
+  },
+
+  {
+    "Name": "Kidnapping"
+  },
+
+  {
+    "Name": "Car Accident"
+  },
+
+  {
+    "Name": "Garbage"
+  },
+
+  {
+    "Name": "Pothole"
+  },
+
+  {
+    "Name": "Damaged Road"
+  },
+
+  {
+    "Name": "Traffic Jam"
+  },
+
+  {
+    "Name": "Fire"
+  },
+
+  {
+    "Name": "Gas Leak"
+  },
+
+  {
+    "Name": "Electrical"
+  },
+
+  {
+    "Name": "Water Leakage"
+  },
+
+  {
+    "Name": "Power Outage"
+  },
+
+  {
+    "Name": "Broken Light Pole"
+  },
+
+  {
+    "Name": "Sewer Blockage"
+  },
+
+  {
+    "Name": "Fraud and Deception"
+  },
+
+  {
+    "Name": "Extortion and Harassment"
+  },
+
+  {
+    "Name": "Identity and Impersonation"
+  },
+
+  {
+    "Name": "Privacy and Unauthorized Access"
+  },
+
+  {
+    "Name": "Other"
+  }
+
+]

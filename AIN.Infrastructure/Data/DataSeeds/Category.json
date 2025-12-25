@@ -1,0 +1,27 @@
+[
+    {
+        "Name" : "Security",
+        "Description" : "Handling safety and security issues"
+    },
+
+    {
+        "Name" : "Road Problems",
+        "Description" : "Managing road and transportation issues"
+    },
+
+    {
+        "Name" : "Household Accident",
+        "Description" : "Addressing domestic accidents"
+    },
+
+    {
+        "Name" : "Public Utilities",
+        "Description" : "Managing public utility issues"
+    },
+
+  {
+    "Name": "Cyber Issues",
+    "Description": "Online threats, cyberbullying, hacking, and digital misuse"
+  }
+
+]

@@ -1,0 +1,68 @@
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\appsettings.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.exe
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.runtimeconfig.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.Dashboard.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Dashboard.API.props
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Dashboard.API.props
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Dashboard.API.props
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\scopedcss\bundle\Dashboard.API.styles.css
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboar.8272FF5F.Up2Date
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\refint\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.genruntimeconfig.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\Dashboard.API\obj\Debug\net8.0\ref\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\appsettings.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.exe
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.runtimeconfig.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Dashboard.API.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.Dashboard.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.build.Dashboard.API.props
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Dashboard.API.props
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Dashboard.API.props
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\scopedcss\bundle\Dashboard.API.styles.css
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboar.8272FF5F.Up2Date
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\refint\Dashboard.API.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\Dashboard.API.genruntimeconfig.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\Dashboard.API\obj\Debug\net8.0\ref\Dashboard.API.dll

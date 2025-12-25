@@ -1,0 +1,32 @@
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Infrastructure.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Infrastructure.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infr.CAAD4384.Up2Date
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\refint\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.pdb
+C:\Users\Pc.Shop\Desktop\AIN\New folder (2)\AINLast\AIN\AIN.Infrastructure\obj\Debug\net8.0\ref\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Infrastructure.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Infrastructure.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Core.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\bin\Debug\net8.0\AIN.Core.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.sourcelink.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infr.CAAD4384.Up2Date
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\refint\AIN.Infrastructure.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\AIN.Infrastructure.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Infrastructure\obj\Debug\net8.0\ref\AIN.Infrastructure.dll
